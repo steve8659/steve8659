@@ -2,6 +2,14 @@
 
 I build reliable backend systems for robotics simulations and evaluate AI against checkable telemetry.
 
+## Engineering portfolio tracks
+
+| Track | Project | What it proves |
+| --- | --- | --- |
+| **Tier 2 · API Support Engineering** | [API Incident Repro Kit](https://github.com/steve8659/api-incident-repro-kit) | Four HTTP reproductions and a HAR review produce redacted, request-correlated escalation packets with SQL evidence. |
+| **Tier 3 · Infrastructure Escalation Engineering** | [Infrastructure Recovery Lab](https://github.com/steve8659/infrastructure-recovery-lab) | Rollback and failover restore four client probes and verify six exact records after two failure modes. |
+| **CS bachelor’s track · C++ Simulation Engineering** | [2D Rigid-Body Replay Lab](https://github.com/steve8659/rigid-body-replay-lab) | All 721 states replayed. Collision filtering cut candidates by 97.1%. |
+
 ## Featured work
 
 All five projects run in [Robot Black Box](https://github.com/steve8659/robot-black-box), a simulated rover platform that connects job execution, telemetry, and incident replay.
