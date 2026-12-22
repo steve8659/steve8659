@@ -8,7 +8,7 @@ I build reliable backend systems for robotics simulations and evaluate AI agains
 | --- | --- | --- |
 | **Tier 2 · API Support Engineering** | [API Incident Repro Kit](https://github.com/steve8659/api-incident-repro-kit) | Four HTTP reproductions and a HAR review produce redacted, request-correlated escalation packets with SQL evidence. |
 | **Tier 3 · Infrastructure Escalation Engineering** | [Infrastructure Recovery Lab](https://github.com/steve8659/infrastructure-recovery-lab) | Rollback and failover restore four client probes and verify six exact records after two failure modes. |
-| **CS bachelor’s track · C++ Simulation Engineering** | [2D Rigid-Body Replay Lab](https://github.com/steve8659/rigid-body-replay-lab) | All 721 states replayed. Collision filtering cut candidates by 97.1%. |
+| **CS bachelor’s track · C++ Simulation Engineering** | [2D Disk Collision and Replay Lab](https://github.com/steve8659/rigid-body-replay-lab) | All 721 states replayed. Full-step timing compares sweep-and-prune with direct all-pairs at up to 10,000 disks. |
 
 ## Featured work
 
